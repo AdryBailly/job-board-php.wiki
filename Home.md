@@ -2,7 +2,7 @@
 
 Ce Wiki centralise toutes les offres d'emploi publiées sur le repository.
 
-## Légende des emojis
+## Explication de la légende
 - 🔥 Recrutement actif en cours
 - ✨ Recrutement au profil (opportunisme)
 - 🏠 Full remote possible
@@ -16,6 +16,5 @@ Ce Wiki centralise toutes les offres d'emploi publiées sur le repository.
 
 Chaque offre est détaillée dans une fiche dédiée, accessible depuis les pages de stack ou de ville.
 
----
-
-*Ce Wiki est mis à jour manuellement pour garantir une navigation claire et structurée.*
+Bonne lecture à tous !
+Adrien
