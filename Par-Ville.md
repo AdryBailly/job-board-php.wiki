@@ -2,8 +2,6 @@
 
 Retrouve ici toutes les offres classées d'abord par ville, puis par stack principale.
 
-## Exemple de structure :
-
 ### Lyon
 - **Symfony**
   - [TOULOISIRS.md](../blob/main/TOULOISIRS.md) 🔥
@@ -12,12 +10,14 @@ Retrouve ici toutes les offres classées d'abord par ville, puis par stack princ
 
 ### Toulouse
 - **Symfony**
-  - [AUTRE_JOB.md](../blob/main/AUTRE_JOB.md) 🔥
+  - [GL_EVENTS.md](../blob/main/GL_EVENTS.md) 🔥
 
 ### Autres villes
 - **Stack principale**
-  - [JOB.md](../blob/main/JOB.md)
+  - [DrDATA.md](../blob/main/DrDATA.md)
+  - [LEPERMISLIBRE.md](../blob/main/LEPERMISLIBRE.md)
+  - [OPERA_ENERGIE.md](../blob/main/OPERA_ENERGIE.md)
 
 ---
 
-*Cette page est à compléter et à mettre à jour à chaque ajout d'offre.*
+*Cette page est générée à la main à partir des fichiers jobs MD du repository. Merci de la mettre à jour à chaque ajout d'offre.*
